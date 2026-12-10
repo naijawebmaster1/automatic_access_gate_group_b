@@ -16,7 +16,9 @@ def main():
         while True:
             try:
                 #########################################
-                pass # REMOVE THIS LINE
+                gate.update_gate()
+                gate.close_gate_override()
+                print(f"Gate Open: {gate.gate_open}, Gate Angle: {gate.gate_angle}")
                 ####### IMPLEMENT YOUR CODE HERE ########
 
                 #########################################
