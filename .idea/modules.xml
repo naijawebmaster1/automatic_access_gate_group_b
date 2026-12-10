@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/automatic_access_gate_group_b.iml" filepath="$PROJECT_DIR$/.idea/automatic_access_gate_group_b.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/automatic-access-gate-group-b.iml" filepath="$PROJECT_DIR$/.idea/automatic-access-gate-group-b.iml" />
     </modules>
   </component>
 </project>
